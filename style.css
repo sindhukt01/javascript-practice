@@ -1,0 +1,15 @@
+body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+ul{
+    list-style-type: none;
+    padding: 0;
+    color: cornflowerblue;
+}
+ol{
+    padding-left: 20px;
+    color: #000000;
+}

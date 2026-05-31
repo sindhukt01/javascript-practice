@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=33, initial-scale=1.0">
+    <title>square and cube</title>
+</head>
+<body>
+    <h2>Squares and Cubes</h2>
+    Enter a number:
+    <input type="number" id="num">
+    <button onclick="calculate()">Calculate</button>
+    <p id="result"></p>
+    <script>
+        function calculate(){
+            let n=document.getElementById("num").value;
+            let output =" ";
+        for(i=0;i<=n;i++){
+          let square=i*i;
+          let cube=i*i*i;
+          output+="number:"+i+"square:"+square+"cube:"+cube+"<br>";
+        }
+          document.getElementById('result').innerHTML = output;
+        }
+    </script>
+</body>
+</html>
